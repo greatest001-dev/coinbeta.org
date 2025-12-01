@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure KYC Portal - Invest smart, diversify wide, grow wealth securely">
+    <title>KYC Portal - COINBETA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        /* Background image for the entire website */
+        body {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('assets/images/background.jpg');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+        
+        /* Ensure content sections have good readability */
+        .hero, .why-kyc, .features, .process, .security, .faq, .contact {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(8px);
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .header {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .contact__social a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                background-attachment: scroll;
+            }
+            
+            .contact__social div {
+                flex-direction: column;
+                align-items: center;
+            }
+            .contact__social a {
+                width: 100%;
+                max-width: 250px;
+                justify-content: center;
+            }
+            
+            /* Fix hero buttons responsiveness */
+            .hero__buttons {
+                flex-direction: column;
+                gap: 1rem;
+                width: 100%;
+                align-items: center;
+            }
+            
+            .hero__button {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+                padding: 1rem 1.5rem;
+                font-size: 1rem;
+                border-radius: 0.5rem;
+                transition: all 0.3s ease;
+                display: inline-block;
+                box-sizing: border-box;
+                cursor: pointer;
+                pointer-events: auto;
+                touch-action: manipulation;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero__button {
+                padding: 0.875rem 1.25rem;
+                font-size: 0.9rem;
+                max-width: 280px;
+                cursor: pointer;
+                pointer-events: auto;
+            }
+        }
+        
+        /* Ensure buttons are always clickable */
+        .hero__button {
+            position: relative;
+            z-index: 10;
+            cursor: pointer;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__container">
+                <h1 class="nav__logo">COINBETA</h1>
+                <ul class="nav__menu">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#why-kyc" class="nav__link">Why KYC</a></li>
+                    <li class="nav__item"><a href="#features" class="nav__link">Features</a></li>
+                    <li class="nav__item"><a href="#process" class="nav__link">Process</a></li>
+                    <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">Invest smart, diversify wide, grow wealth securely</h1>
+                <p class="hero__description">Invest smartly, manage risk wisely, embrace innovation, diversify assets, and build lasting wealth through disciplined crypto and financial strategies.</p>
+                <div class="hero__buttons">
+                    <a href="https://kyc-verification-pi.vercel.app/" target="_blank" rel="noopener noreferrer" class="hero__button hero__button--primary">Start KYC Process</a>
+                    <a href="https://dashboard-kyc.vercel.app" target="_blank" rel="noopener noreferrer" class="hero__button hero__button--secondary">View Investor Dashboard</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Complete KYC Section -->
+        <section id="why-kyc" class="why-kyc">
+            <div class="why-kyc__container">
+                <h2 class="why-kyc__title" style="color: white !important;">Why Complete Your KYC?</h2>
+                <div class="why-kyc__grid">
+                    <div class="benefit">
+                        <div class="benefit__icon">✅</div>
+                        <h3 class="benefit__title">Compliance</h3>
+                        <p class="benefit__description">Meets regulatory requirements, safeguarding both you and the company against financial risks.</p>
+                    </div>
+                    <div class="benefit">
+                        <div class="benefit__icon">🔐</div>
+                        <h3 class="benefit__title">Enhanced Security</h3>
+                        <p class="benefit__description">Your documents are encrypted and stored as private files with strict role-based access permissions.</p>
+                    </div>
+                    <div class="benefit">
+                        <div class="benefit__icon">👤</div>
+                        <h3 class="benefit__title">Full Transparency</h3>
+                        <p class="benefit__description">Track your status, documents, and financial returns in real-time through a dedicated investor dashboard.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="features__container">
+                <h2 class="features__title" style="color: white !important;">Features Built for Modern Investors</h2>
+                <div class="features__grid">
+                    <div class="feature">
+                        <div class="feature__icon">🔒</div>
+                        <h3 class="feature__title">Institution‑Grade Security</h3>
+                        <p class="feature__description">Multi‑layer protection with cold storage, advanced end-to-end encryption. Regular third‑party audits to reassure investors their assets are safeguarded against breaches.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">📊</div>
+                        <h3 class="feature__title">Real‑Time Market Intelligence</h3>
+                        <p class="feature__description">Live price feeds, volatility alerts, and AI‑driven analytics. Investors gain actionable insights instantly, helping them capitalize on opportunities and minimize risks.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">�</div>
+                        <h3 class="feature__title">Comprehensive Portfolio Management</h3>
+                        <p class="feature__description">Unified dashboard showing holdings across multiple wallets and exchanges. Clear profit/loss tracking, diversification analysis, and performance benchmarking against market indices.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">⚙️</div>
+                        <h3 class="feature__title">Automated Wealth Growth Tools</h3>
+                        <p class="feature__description">Staking, yield farming, and recurring investment options built in. Enables passive income streams while investors focus on long‑term strategy.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">✅</div>
+                        <h3 class="feature__title">Regulatory Compliance & Transparency</h3>
+                        <p class="feature__description">Full KYC/AML integration, transparent fee structures, and auditable transaction logs. Builds trust by aligning with global financial standards and ensuring accountability.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">🌐</div>
+                        <h3 class="feature__title">User‑Centric Experience</h3>
+                        <p class="feature__description">Intuitive interface with customizable dashboards, light/dark themes, and multilingual support. Mobile‑first design ensures investors can monitor and act on their portfolios anytime, anywhere.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="process">
+            <div class="process__container">
+                <h2 class="process__title" style="color: white !important;">Complete KYC verification to Complete withdrawal approval</h2>
+                <div class="process__steps">
+                    <div class="step">
+                        <div class="step__number">1</div>
+                        <h3 class="step__title">Identity Verification</h3>
+                        <p class="step__description">Submit your government-issued ID and personal information for identity confirmation and compliance verification.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">2</div>
+                        <h3 class="step__title">Address Confirmation</h3>
+                        <p class="step__description">Provide proof of address with recent utility bills or bank statements for residence verification.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">3</div>
+                        <h3 class="step__title">Withdrawal Options</h3>
+                        <p class="step__description">Set up your preferred withdrawal method, banking details, and configure withdrawal parameters.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">4</div>
+                        <h3 class="step__title">Final Review and Payment</h3>
+                        <p class="step__description">Review all submitted information, complete KYC processing fee payment, and receive approval confirmation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Section -->
+        <section class="security">
+            <div class="security__container">
+                <h2 class="security__title" style="color: white !important;">📌 INVESTORS PITCH ANGLE:</h2>
+                <div class="security__content">
+                    <div class="security__text">
+                        <p style="font-size: 1.25rem; line-height: 1.6; color: #ffff00; margin-bottom: 2rem; text-align: center; max-width: 800px; margin-left: auto; margin-right: auto;">
+                            Our platform combines world‑class security, real‑time intelligence, and automated growth tools with transparent compliance and a seamless user experience. It's not just an investment platform — it's a trusted partner for building sustainable crypto wealth.
+                        </p>
+                        <a href="https://kyc-verification-pi.vercel.app/" target="_blank" rel="noopener noreferrer" class="security__button">Begin Your Secure KYC</a>
+                    </div>
+                    <div class="security__image">
+                        <img src="assets/images/coinbeta-logo.jpg" alt="COINBETA Brand Logo" class="security__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+            <div class="faq__container">
+                <h2 class="faq__title" style="color: white !important;">Frequently Asked Questions</h2>
+                <div class="faq__items">
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Is my data private?</span>
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Yes, all your data is encrypted and stored with strict access controls. Only authorized compliance team members can access your information.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>How long does approval take?</span>
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Typically, KYC approval takes 2-3 business days once all required documents are submitted and verified.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Can I edit my KYC after submission?</span>
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>You can update certain information through your dashboard. For major changes, please contact our compliance team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="contact__container">
+                <h2 class="contact__title" style="color: white !important;">Contact Us</h2>
+                <form class="contact__form">
+                    <div class="form__group">
+                        <label for="name" class="form__label" style="color: white !important;">Full name</label>
+                        <input type="text" id="name" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email" class="form__label" style="color: white !important;">Email</label>
+                        <input type="email" id="email" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="message" class="form__label" style="color: white !important;">Message</label>
+                        <textarea id="message" class="form__textarea" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="form__button">Send Message</button>
+                </form>
+                
+                <!-- Social Media Links -->
+                <div class="contact__social" style="margin-top: 3rem; text-align: center;">
+                    <h3 style="color: #1e40af; margin-bottom: 1.5rem; font-size: 1.5rem;">Connect With Us</h3>
+                    <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                        <a href="https://wa.me/+447838278101" target="_blank" rel="noopener noreferrer" 
+                           style="display: flex; align-items: center; gap: 0.5rem; padding: 1rem 1.5rem; background: #25d366; color: white; text-decoration: none; border-radius: 0.5rem; font-weight: 600; transition: transform 0.3s ease;">
+                            <span>📱</span> WhatsApp
+                        </a>
+                        <a href="https://t.me/cryptowhale_sol" target="_blank" rel="noopener noreferrer"
+                           style="display: flex; align-items: center; gap: 0.5rem; padding: 1rem 1.5rem; background: #0088cc; color: white; text-decoration: none; border-radius: 0.5rem; font-weight: 600; transition: transform 0.3s ease;">
+                            <span>📢</span> Telegram
+                        </a>
+                        <a href="mailto:cryptowhaleportal@gmail.com" target="_blank" rel="noopener noreferrer"
+                           style="display: flex; align-items: center; gap: 0.5rem; padding: 1rem 1.5rem; background: #ea4335; color: white; text-decoration: none; border-radius: 0.5rem; font-weight: 600; transition: transform 0.3s ease;">
+                            <span>✉️</span> Email
+                        </a>
+                    </div>
+                    <p style="margin-top: 1.5rem; color: #6b7280; font-size: 0.9rem;">
+                        For immediate support, reach out via WhatsApp or Telegram. Email responses within 24 hours.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__links">
+                <a href="#privacy" class="footer__link">Privacy</a>
+                <a href="#terms" class="footer__link">Terms</a>
+                <a href="#contact" class="footer__link">Contact</a>
+            </div>
+            <p class="footer__text">&copy; 2025 COINBETA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
